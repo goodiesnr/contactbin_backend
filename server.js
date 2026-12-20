@@ -10,7 +10,7 @@ const mongodb_url = process.env.MONGO_URI;
 
 const allowedOrigins = [
   "http://localhost:5173",
-  "https://docbasin-f.vercel.app",
+  "https://contactbin.vercel.app",
 ];
 
 app.use(express.json());
